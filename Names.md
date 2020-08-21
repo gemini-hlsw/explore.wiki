@@ -20,7 +20,8 @@ Names for hosts in a common domain. e.g gemini.edu
 * itc.service.gemini.edu _(integration time calculator)_
 * odb.service.gemini.edu _(observing database)_
 * res.service.gemini.edu _(resource)_
-* trg.service.gemini.edu _(target)_
 * sch.service.gemini.edu _(scheduler)_
 * sso.service.gemini.edu _(single sign on)_
+* trg.service.gemini.edu _(target)_
+
 
