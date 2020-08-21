@@ -6,6 +6,7 @@ Names for hosts in a common domain. e.g gemini.edu
 * browse.gemini.edu
 * chronicle.gemini.edu
 * dashboard.gemini.edu
+* engage.gemini.edu
 * explore.gemini.edu
 * observe.gemini.edu
 * resource.gemini.edu
@@ -14,14 +15,14 @@ Names for hosts in a common domain. e.g gemini.edu
 
 # Services
 
-* ags.service.gemini.edu _(auto-guide star)_
-* calibration.service.gemini.edu
-* env.service.gemini.edu _(environmental monitor)_
-* itc.service.gemini.edu _(integration time calculator)_
-* odb.service.gemini.edu _(observing database)_
-* resource.service.gemini.edu
-* scheduler.service.gemini.edu
-* sso.service.gemini.edu _(single sign-on)_
-* target.service.gemini.edu
+* ags.api.gemini.edu _(auto-guide star)_
+* calibration.api.gemini.edu
+* env.api.gemini.edu _(environmental monitor)_
+* itc.api.gemini.edu _(integration time calculator)_
+* odb.api.gemini.edu _(observing database)_
+* resource.api.gemini.edu
+* scheduler.api.gemini.edu
+* sso.api.gemini.edu _(single sign-on)_
+* target.api.gemini.edu
 
 
