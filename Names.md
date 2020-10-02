@@ -15,14 +15,14 @@ Names for hosts in a common domain. e.g gemini.edu
 
 # Services
 
-* ags.api.gemini.edu _(auto-guide star)_
-* calibration.api.gemini.edu
-* env.api.gemini.edu _(environmental monitor)_
-* itc.api.gemini.edu _(integration time calculator)_
-* odb.api.gemini.edu _(observing database)_
-* resource.api.gemini.edu
-* scheduler.api.gemini.edu
-* sso.api.gemini.edu _(single sign-on)_
-* target.api.gemini.edu
+* ags.gpp.gemini.edu _(auto-guide star)_
+* calibration.gpp.gemini.edu
+* env.gpp.gemini.edu _(environmental monitor)_
+* itc.gpp.gemini.edu _(integration time calculator)_
+* odb.gpp.gemini.edu _(observing database)_
+* resource.gpp.gemini.edu
+* scheduler.gpp.gemini.edu
+* sso.gpp.gemini.edu _(single sign-on)_
+* target.gpp.gemini.edu
 
 
